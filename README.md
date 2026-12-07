@@ -8,7 +8,11 @@ An interactive virtual electronics laboratory built to make electronics practice
 
 **Completely free for students and electronics enthusiasts.**
 
-\<p align="center">   \<a href="[https://github.com/tellobrothers/at801-downloads/releases/latest](https://github.com/tellobrothers/at801-downloads/releases/latest)">     \<img src="[https://img.shields.io/badge/Download-AT--801%20for%20Windows-2563EB?style=for-the-badge&logo=windows&logoColor=white](https://img.shields.io/badge/Download-AT--801%20for%20Windows-2563EB?style=for-the-badge\&logo=windows\&logoColor=white)" alt="Download AT-801">   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/tellobrothers/at801-downloads/releases/latest">
+    <img src="https://img.shields.io/badge/Download-AT--801%20for%20Windows-2563EB?style=for-the-badge&logo=windows&logoColor=white" alt="Download AT-801">
+  </a>
+</p>
 
 ### Installation
 
