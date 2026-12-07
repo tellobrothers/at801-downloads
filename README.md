@@ -116,8 +116,7 @@ I hope it makes someone's learning journey a little easier.
 
 ---
 
-\<p align="center">
-&#x20; \<b>Developed by Arafatul Islam\</b>\<br>
-&#x20; \<br>\<br>
-&#x20;  ⚡
-\</p>
+<p align="center">
+  <strong>Developed by Arafatul Islam | CSE</strong><br>
+  ⚡
+</p>
